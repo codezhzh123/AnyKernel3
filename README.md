@@ -28,7 +28,7 @@ Built upon [AnyKernel3](https://github.com/osm0sis/AnyKernel3), this repository 
 | 13 | 5.10 | `kernel-a13-5-10.yml` |
 | 13 | 5.15 | `kernel-a13-5-15.yml` |
 | 14 | 5.15 | `kernel-a14-5-15.yml` |
-| 14 | 6.1 | `kernel-a14-6-1.yml` |
+| 14 | 6.1.157 | `kernel-a14-6-1.yml` |
 | 15 | 6.6 | `kernel-a15-6-6.yml` |
 | 16 | 6.12 | `kernel-a16-6-12.yml` |
 | 17 | 6.18 | `kernel-a17-6-18.yml` |
@@ -144,7 +144,7 @@ A commit is a hash string representing the state of a repository at a certain po
 | 13 | 5.10 | `kernel-a13-5-10.yml` |
 | 13 | 5.15 | `kernel-a13-5-15.yml` |
 | 14 | 5.15 | `kernel-a14-5-15.yml` |
-| 14 | 6.1 | `kernel-a14-6-1.yml` |
+| 14 | 6.1.157 | `kernel-a14-6-1.yml` |
 | 15 | 6.6 | `kernel-a15-6-6.yml` |
 | 16 | 6.12 | `kernel-a16-6-12.yml` |
 | 17 | 6.18 | `kernel-a17-6-18.yml` |
